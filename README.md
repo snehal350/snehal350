@@ -32,8 +32,6 @@ me.say_hi()
 | **[Magical Hand Drums](https://github.com/snehal350/Magical_Hand_Drums)** | Gesture-based virtual drum kit | `Python` `OpenCV` |
 | **Kaggle: Titanic Survival Prediction** | Beginner ML competition — survival prediction with feature engineering | `Python` `Scikit-learn` |
 
-> 📌 Update the links above once each project has its own GitHub repo.
-
 ---
 🛠️ Tech Stack
 
@@ -41,18 +39,6 @@ me.say_hi()
   <img src="https://skillicons.dev/icons?i=python,java,c,cpp,opencv,tensorflow,pandas,numpy,vscode,arduino&theme=light" />
 </p>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=snehal350&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehal350&layout=compact&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=snehal350&hide_border=true" />
-</p>
-
----
 ### 🧩 Currently Sharpening
 
 - 🧠 Data Structures & Algorithms — Python, Java, C on LeetCode & HackerRank
