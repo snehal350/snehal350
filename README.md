@@ -10,11 +10,8 @@ class Snehal:
     def __init__(self):
         self.role = "B.Tech AI & ML Student"
         self.university = "Sanjivani University, Kopargaon"
-        self.cgpa = 9.07
-        self.languages_spoken = ["Hindi", "Marathi", "English", "Japanese (learning)"]
         self.current_focus = ["Machine Learning", "Statistics for Data Science", "DSA"]
-        self.fun_fact = "I build robots that draw and wearables that track your heartbeat"
-
+        self.fun_fact = "I like turning coursework into real, working projects — wearables to ML models"
     def say_hi(self):
         print("Thanks for stopping by — let's build something!")
 
@@ -38,14 +35,11 @@ me.say_hi()
 > 📌 Update the links above once each project has its own GitHub repo.
 
 ---
-
-### 🛠️ Tech Stack
+🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,opencv,tensorflow,sklearn,pandas,numpy,git,github,vscode,arduino&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,opencv,tensorflow,pandas,numpy,vscode,arduino&theme=light" />
 </p>
-
----
 
 ### 📊 GitHub Stats
 
@@ -58,30 +52,7 @@ me.say_hi()
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=snehal350&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=snehal350&theme=react-dark&hide_border=true" />
-</p>
-
 ---
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=snehal350&theme=flat&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/snehal350/snehal350/output/github-contribution-grid-snake.svg" />
-</p>
-
-> ⚙️ This snake animation needs a one-time GitHub Actions setup — see Step-by-step note below.
-
----
-
 ### 🧩 Currently Sharpening
 
 - 🧠 Data Structures & Algorithms — Python, Java, C on LeetCode & HackerRank
@@ -96,9 +67,9 @@ me.say_hi()
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://leetcode.com/YOUR-LEETCODE-HANDLE"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="https://www.kaggle.com/YOUR-KAGGLE-HANDLE"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
+  <a href="mailto:snehalpatange21@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/snehal_2121/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="https://www.kaggle.com/snehalpatange"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 </p>
 
 <p align="center">
